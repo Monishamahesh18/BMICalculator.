@@ -32,6 +32,7 @@ BMI Categories:
 | 25 and above   | Overweight  |
 
 📸 Screenshot
+
 <img width="598" height="604" alt="image" src="https://github.com/user-attachments/assets/ff4dc0a5-4b45-438e-bdeb-9f0eacca9a7e" />
 <img width="574" height="617" alt="image" src="https://github.com/user-attachments/assets/f7cb9a38-20af-4ff2-9e69-1fcfb1dcc72e" />
 
