@@ -1,0 +1,95 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+/* Page Background */
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #c3d9ff, #e8d5ff);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Center Card */
+.container {
+    width: 330px;
+    padding: 30px;
+    border-radius: 18px;
+    text-align: center;
+}
+
+/* Glassmorphism */
+.glass-card {
+    background: rgba(255, 255, 255, 0.35);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.45);
+}
+
+/* Header */
+h1 {
+    font-size: 28px;
+    margin-bottom: 15px;
+    color: #3b2f7f;
+}
+
+/* Labels */
+label {
+    display: block;
+    text-align: left;
+    font-weight: 600;
+    margin: 10px 0 5px;
+    color: #3d3d3d;
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #d1c4ff;
+    outline: none;
+    font-size: 15px;
+    margin-bottom: 15px;
+    background: rgba(255, 255, 255, 0.75);
+}
+
+input:focus {
+    border-color: #6f59ff;
+    box-shadow: 0 0 5px rgba(111, 89, 255, 0.5);
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #6b63ff, #a06bff);
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0px 5px 15px rgba(111, 89, 255, 0.4);
+}
+
+/* Result Display */
+#result {
+    margin-top: 18px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #3b2f7f;
+}
+
+#result span {
+    color: #000;
+    font-weight: 700;
+}
